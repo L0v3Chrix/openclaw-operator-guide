@@ -1,0 +1,87 @@
+@import "tailwindcss";
+
+:root {
+  --bg: #0a0a0a;
+  --surface: #111111;
+  --surface2: #1a1a1a;
+  --border: #2a2a2a;
+  --text: #f0f0f0;
+  --muted: #888;
+  --accent: #10b981;
+  --accent2: #3b82f6;
+  --warn: #f59e0b;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  background: var(--bg);
+  color: var(--text);
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+  line-height: 1.7;
+}
+
+.prose h1 { font-size: 2rem; font-weight: 800; margin: 2rem 0 1rem; color: #fff; }
+.prose h2 { font-size: 1.4rem; font-weight: 700; margin: 2.5rem 0 0.75rem; color: #fff; padding-bottom: 0.5rem; border-bottom: 1px solid var(--border); }
+.prose h3 { font-size: 1.1rem; font-weight: 600; margin: 1.5rem 0 0.5rem; color: #e5e5e5; }
+.prose p { margin: 0 0 1rem; color: #ccc; }
+.prose ul, .prose ol { margin: 0 0 1rem 1.5rem; color: #ccc; }
+.prose li { margin-bottom: 0.35rem; }
+.prose a { color: var(--accent); text-decoration: none; }
+.prose a:hover { text-decoration: underline; }
+.prose strong { color: #fff; font-weight: 600; }
+.prose code {
+  background: #1e1e1e;
+  border: 1px solid var(--border);
+  border-radius: 4px;
+  padding: 0.15em 0.4em;
+  font-size: 0.875em;
+  color: #7dd3fc;
+  font-family: 'Fira Code', 'Cascadia Code', monospace;
+}
+.prose pre {
+  background: #111;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 1.25rem;
+  overflow-x: auto;
+  margin: 1rem 0 1.5rem;
+  position: relative;
+}
+.prose pre code {
+  background: none;
+  border: none;
+  padding: 0;
+  font-size: 0.85rem;
+  color: #e2e8f0;
+}
+.prose table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 1rem 0 1.5rem;
+  font-size: 0.9rem;
+}
+.prose th {
+  background: var(--surface2);
+  padding: 0.6rem 1rem;
+  text-align: left;
+  color: #fff;
+  font-weight: 600;
+  border-bottom: 2px solid var(--border);
+}
+.prose td {
+  padding: 0.6rem 1rem;
+  border-bottom: 1px solid var(--border);
+  color: #ccc;
+}
+.prose tr:hover td { background: var(--surface2); }
+.prose blockquote {
+  border-left: 3px solid var(--accent);
+  padding: 0.75rem 1.25rem;
+  background: var(--surface);
+  border-radius: 0 8px 8px 0;
+  margin: 1rem 0;
+  color: #aaa;
+  font-style: italic;
+}
+.prose hr { border-color: var(--border); margin: 2rem 0; }
